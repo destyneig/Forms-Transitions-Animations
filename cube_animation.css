@@ -1,0 +1,85 @@
+﻿html {
+   background-color: white;
+}
+
+body {
+   width: 960px;
+   padding: 20px;
+   margin: 3px auto;
+   background-color: white;
+   position: relative;
+}
+
+h1 {
+   font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+   color: white;
+   text-shadow: 0px 0px 2px black, 0px 0px 20px black;
+   font-size: 4em;
+   text-align: center;
+}
+
+#cube {
+	position: absolute;
+	top: 300px;
+	left: 350px;
+	width: 300px;
+	height: 300px;
+	perspective: 2000px;
+	transform: rotateX(24deg) rotateY(40deg);  
+	transform-style: preserve-3d;   
+}
+
+#cube img {
+   display: block;
+   width: 300px;
+   height: 300px;
+   position: absolute;
+   top: 0px;
+   left: 0px;
+} 
+
+#faceFront {animation: moveFront 3s forwards;}
+#faceBack {animation: moveBack 3s forwards;}
+#faceBottom {animation: moveBottom 3s forwards;}
+#faceLeft {animation: moveLeft 3s forwards;}
+#faceTop {animation: moveTop 3s forwards;}
+#faceRight {animation: moveRight 3s forwards;}
+
+#cube {animation: spinCube 3s 3s linear infinite;}
+
+@keyframes moveFront {
+	0% {transform: translate3d(0px, 0px, 0px);}
+	100% {transform: translate3d(0px, 0px, 150px);}		
+}
+
+@keyframes moveBack {
+	0% {transform: rotateY(0deg) translate3d(0px, 0px, 0px)}
+	100% {transform: rotateY(180deg) translate3d(0px, 0px, 150px);}		
+}
+
+@keyframes moveBottom {
+	0% {transform: rotateX(0deg) translate3d(0px, 0px, 0px);}
+	100% {transform: rotateX(-90deg) translate3d(0px, 0px, 150px);}		
+}
+
+@keyframes moveLeft {
+	0% {transform: rotateY(0deg) translate3d(0px, 0px, 0px);	}
+	100% {transform: rotateY(-90deg) translate3d(0px, 0px, 150px);}		
+}
+
+@keyframes moveRight {
+	0% {rotateY(0deg) translate3d(0px, 0px, 0px);}
+	100% {transform: rotateY(90deg) translate3d(0px, 0px, 150px);}		
+}
+
+@keyframes moveTop {
+	0% {transform: rotateX(0deg) translate3d(0px, 0px, 0px);}	
+	100% {transform: rotateX(90deg) translate3d(0px, 0px, 150px);}		
+}
+
+@keyframes spinCube {
+   0% {transform: rotateX(24deg) rotateY(40deg);} 
+   50% {transform: rotateX(204deg) rotateY(220deg);}
+   100% {transform: rotateX(384deg) rotateY(400deg); }
+}
+

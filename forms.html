@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="g" method="GET">
+        <fieldset>
+            <legend>Fieldset 1</legend>
+            <!--Name - input type is text by default-->
+            <div>
+                <label for="form_name">Name: </label>
+                <input name="name" id="form_name" value="Jane Doe">
+            </div>
+            <br>
+            <!--Password-->
+            <div>
+                <label for="form_pwd">Password: </label>
+                <input name="password" id="form_pwd" type="password" placeholder="Enter your student ID" required>
+            </div>
+            <br>
+            <!--Number-->
+            <div>
+                <label for="form_number">Number: </label>
+                <input type="number" id="form_number" name="number" min="1" max="10" step="2">
+            </div>
+            <br>
+            <!--Email-->
+            <div>
+                <label for="form_email">Email: </label>
+                <input type="email" id="form_email" name="email">
+            </div>
+            <br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Fieldset 2</legend>
+            <!--Date-->
+            <div>
+                <label for="form_date">Date: </label>
+                <input type="date" id="form_date" name="date">
+            </div>
+            <br>
+            <!--Time-->
+            <div>
+                <label for="form_time">Time: </label>
+                <input type="time" id="form_time" name="time">
+            </div>
+            <br>
+            <!--Date Time-->
+            <div>
+                <label for="form_datetime">Date Time: </label>
+                <input type="datetime-local" id="form_datetime" name="datetime">
+            </div>
+            <!--Phone-->
+            <br>
+            <div>
+                <label for="form_phone">Phone: </label>
+                <input type="phone" id="form_phone" name="phone">
+            </div>
+            <br>
+            <!--URL-->
+            <div>
+                <label for="form_url">URL: </label>
+                <input type="url" id="form_url" name="url">
+            </div>
+            <br>
+            <!--Checkbox-->
+            <div>
+                Checkbox
+                <div>
+                    <label for="form_check1">Option 1: </label>
+                    <input type="checkbox" id="form_check1" name="check1">
+                </div>
+                <div>
+                    <label for="form_check2">Option 2: </label>
+                    <input type="checkbox" id="form_check2" name="check2">
+                </div>
+            </div>
+            <br>
+            <!--Dropdown-->
+            <div>
+                <!--Use multiple attribute to allow multiple selections-->
+                <label form="form_drop">Dropdown: </label>
+                <select name="dropdown" id="form_drop">
+                    <option value="Option 1">Value 1</option>
+                    <option value="Option 2">Value 2</option>
+                    <option value="Option 3">Value 3</option>
+                </select>
+            </div>
+            <br>
+            <!--Radio-->
+            <div>
+                <label for="form_radio">Radio</label>
+                <div>
+                    <input type="radio" id="form_radio" name="radio" value="Option 1">
+                    <label>Option 1</label>
+                </div>
+                <div>
+                    <input type="radio" id="form_radio" name="radio" value="Option 2">
+                    <label>Option 2</label>
+                </div>
+                <div>
+                    <input type="radio" id="form_radio" name="radio" value="Option 3">
+                    <label>Option 3</label>
+                </div>
+            </div>
+            <br>
+            <!--Text Area-->
+            <div>
+                <label for="form_textarea">Text Area: </label>
+                <textarea id="form_textarea" name="textarea"></textarea>
+            </div>
+            <br>
+            <!--Single File-->
+            <div>
+                <label for="form_file">Upload file</label>
+                <input type="file" id="form_file" name="file">
+            </div>
+            <br>
+            <!--Multiple Files-->
+            <div>
+                <label for="form_file">Upload file</label>
+                <input type="file" id="form_file" name="file" multiple>
+            </div>
+            <br>
+            <!--Color Picker-->
+            <div>
+                <label for="form_color">Choose a color</label>
+                <input type="color" id="form_color" name="color">
+            </div>
+            <br>
+            <!--Range-->
+            <div>
+                <label for="form_range">Range: </label>
+                <label>Highly Unlikely</label>
+                <input type="range" id="form_range" name="range">
+                <label>Highly Likely</label>
+            </div>
+        </fieldset>    
+        <br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>

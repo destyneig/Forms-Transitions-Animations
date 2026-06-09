@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            background-color: coral;
+
+        }
+
+        .box {
+            background-color: aquamarine;
+            width: 250px;
+            height: 250px;
+            position: relative;
+
+            /*animation-name: anime1;*/
+            animation-name: anime2;
+            animation-duration: 2s;
+            animation-iteration-count: 3;
+        
+            animation-timing-function: ease-in;
+
+            animation-fill-mode: backwards;
+        }
+
+        @keyframes anime1 {
+            from{
+                width: 200px;
+            }
+
+            to {
+                width: 600px;
+            }
+        }
+
+        @keyframes anime2 {
+            0%{
+                top: 0px;
+                left: 0px;
+            }
+            
+            25% {
+                top: 250px;
+                left: 0px;
+            }
+
+            75%{
+                top: 250px;
+                left: 250px;
+            }
+
+            100%{
+                top: 0px;
+                left: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"></div>
+    </div>
+</body>
+</html>
